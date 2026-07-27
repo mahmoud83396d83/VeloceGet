@@ -1,0 +1,6 @@
+{
+  "name": "VeloceGet",
+  "description": "Professional video downloader with real-time download tracking, format selection, and download history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
